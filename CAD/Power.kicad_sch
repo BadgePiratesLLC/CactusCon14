@@ -3450,7 +3450,7 @@
 		)
 	)
 	(symbol
-		(lib_id "BadgePirates:R_330k_1206")
+		(lib_id "Device:R_Small_US")
 		(at 83.82 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3485,7 +3485,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2304140030_YAGEO-AC1206JR-07330KL_C229929.pdf"
+		(property "Datasheet" "~"
 			(at 83.82 82.55 0)
 			(effects
 				(font
@@ -3494,7 +3494,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small US symbol"
 			(at 83.82 82.55 0)
 			(effects
 				(font
@@ -3512,7 +3512,7 @@
 				(hide yes)
 			)
 		)
-		(property "MFG" "YAGEO"
+		(property "MFG" "UNI-ROYAL"
 			(at 83.82 82.55 0)
 			(effects
 				(font
@@ -3521,7 +3521,7 @@
 				(hide yes)
 			)
 		)
-		(property "MFG_PN" "AC1206JR-07330KL"
+		(property "MFG_PN" "1206W4F3300T5E"
 			(at 83.82 82.55 0)
 			(effects
 				(font
@@ -3539,7 +3539,7 @@
 				(hide yes)
 			)
 		)
-		(property "Vendor1_PN" "C229929"
+		(property "Vendor1_PN" "C17930"
 			(at 83.82 82.55 0)
 			(effects
 				(font
@@ -3548,7 +3548,7 @@
 				(hide yes)
 			)
 		)
-		(property "Vendor1_URL" "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-AC1206JR-07330KL_C229929.html"
+		(property "Vendor1_URL" "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-1206W4F3300T5E_C17930.html"
 			(at 83.82 82.55 0)
 			(effects
 				(font
